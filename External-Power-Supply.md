@@ -1,1 +1,1 @@
-talk about the Toaster I used
+While not necessary for the project, I also used a Toaster (usb breadboard power supply) to power the breadboard even when the programmer was not attached to the system. In this way you can still see all of the functionality of the project, except, of course, the serial data from the arduino. 
