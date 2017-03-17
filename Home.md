@@ -1,3 +1,5 @@
 # Welcome to the MPU-6050_Arduino wiki!
 
-here is where I am going to put an initial description of the project in general
+![complete project](https://github.com/oddity1427/MPU-6050_Arduino/blob/master/20170316_231532.jpg)
+
+This project was to interface the MPU-6050 accelerometer/gyroscope chip with the arduino and be able to physically display a response to those physical factors. The final form that the project took is above, with the arduino communicating with the MPU-6050 and displaying differing amounts of LEDs corresponding to each physical axis depending on the amount of force in any direction. The picture above, for example, shows it displaying 2 red LEDs signifying that it is reading a meaningful amount of force due to gravity along the z-axis alone. While somewhat on the simple side, the arduino responds very quickly to changes in orientation. While connected through the FTDI chip to a computer, it also displays the current reading from he sensor via the serial monitor. No external libraries are used, aside from the wire arduino header to handle the I2C protocol.
