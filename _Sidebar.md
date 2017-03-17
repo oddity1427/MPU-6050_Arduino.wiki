@@ -1,6 +1,6 @@
 ### Intro
 
-[[Intro]]
+[[Home]]
 
 ### Component Information
 
