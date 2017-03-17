@@ -1,7 +1,9 @@
-## Intro
+### Intro
 
-## Component Information
+[[Intro]]
 
-## Creating the Project
+### Component Information
 
-## Project Challenges
+### Creating the Project
+
+### Project Challenges
