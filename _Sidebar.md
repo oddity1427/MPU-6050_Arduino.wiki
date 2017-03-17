@@ -11,3 +11,5 @@
 [[Hardware Overview]]
 
 ### Project Challenges
+
+[[Challenges for Midterm]]
