@@ -4,7 +4,7 @@
 
 ### Component Information
 
-[[MPU 6050 chip and operation]]
+[[Hardware Overview]]
 
 ### Creating the Project
 
