@@ -1,1 +1,1 @@
-here is where I will talk about the chip
+![small size, big functionality](http://1.bp.blogspot.com/-VD4tnn3Towo/UnkvTpt2WvI/AAAAAAAAA2o/0Aa5WlIVXn8/s1600/mpu-6050.jpg)
