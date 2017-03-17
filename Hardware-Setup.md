@@ -1,0 +1,1 @@
+talk about all of the soldering and prep for the assembly
