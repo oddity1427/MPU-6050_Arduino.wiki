@@ -1,0 +1,1 @@
+talk about not being able to get the motor drivers in time for the presentation.
