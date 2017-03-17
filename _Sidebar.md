@@ -4,7 +4,7 @@
 
 ### Component Information
 
-[[MPU 6050 chip and operation]]
+[[MPU 6050 Accelerometer/Gyroscope]]
 
 ### Creating the Project
 
