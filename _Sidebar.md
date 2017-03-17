@@ -4,8 +4,10 @@
 
 ### Component Information
 
-[[Hardware Overview]]
+[[MPU 6050 chip and operation]]
 
 ### Creating the Project
+
+[[Hardware Overview]]
 
 ### Project Challenges
