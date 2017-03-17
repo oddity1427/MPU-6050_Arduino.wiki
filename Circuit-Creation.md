@@ -1,0 +1,1 @@
+put the circuit diagram here and talk about how you set all of the project up
